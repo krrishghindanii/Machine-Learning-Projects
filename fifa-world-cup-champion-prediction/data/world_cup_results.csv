@@ -1,0 +1,89 @@
+year,team,continent,world_cup_appearances_before,fifa_ranking,won_previous_world_cup,runner_up_before,goals_scored_tournament,goals_conceded_tournament,group_stage_wins,group_stage_draws,group_stage_losses,knockout_reached,host_nation,is_champion
+1930,Uruguay,South America,0,1,0,0,15,3,2,0,0,7,1,1
+1930,Argentina,South America,0,2,0,0,18,12,2,0,0,6,0,0
+1930,Brazil,South America,0,3,0,0,5,2,1,1,0,4,0,0
+1930,United States,North America,0,4,0,0,7,6,2,0,0,5,0,0
+1934,Italy,Europe,0,1,0,0,5,4,1,0,0,7,1,1
+1934,Czechoslovakia,Europe,0,2,0,0,6,3,1,0,0,6,0,0
+1934,Germany,Europe,0,3,0,0,11,6,2,0,0,5,0,0
+1934,Austria,Europe,0,4,0,0,7,7,1,0,0,5,0,0
+1938,Italy,Europe,1,1,1,0,11,5,2,0,0,7,0,1
+1938,Hungary,Europe,0,2,0,0,15,5,2,0,0,6,0,0
+1938,Brazil,South America,1,3,0,0,11,6,2,0,0,5,0,0
+1938,Sweden,Europe,0,4,0,0,5,5,1,0,0,5,0,0
+1950,Uruguay,South America,1,1,1,0,8,2,1,1,0,5,0,1
+1950,Brazil,South America,2,2,0,0,22,6,2,0,0,4,1,0
+1950,Sweden,Europe,1,3,0,0,11,15,1,0,1,3,0,0
+1950,Spain,Europe,1,4,0,0,4,6,1,0,1,3,0,0
+1954,West Germany,Europe,1,3,0,0,25,14,2,0,0,7,0,1
+1954,Hungary,Europe,1,1,0,1,27,10,2,0,0,6,0,0
+1954,Austria,Europe,2,4,0,0,12,10,1,0,1,5,0,0
+1954,Uruguay,South America,2,2,1,0,16,9,1,1,0,5,0,0
+1958,Brazil,South America,3,1,0,0,16,4,2,0,0,7,0,1
+1958,Sweden,Europe,2,2,0,0,12,10,2,0,0,6,1,0
+1958,France,Europe,2,3,0,0,23,13,2,0,0,5,0,0
+1958,West Germany,Europe,2,4,1,0,12,14,1,0,1,5,0,0
+1962,Brazil,South America,4,1,1,0,14,5,2,0,0,7,0,1
+1962,Czechoslovakia,Europe,2,2,0,1,13,6,2,0,0,6,0,0
+1962,Chile,South America,2,3,0,0,10,8,2,0,0,5,1,0
+1962,Yugoslavia,Europe,3,4,0,0,8,7,1,1,0,5,0,0
+1966,England,Europe,3,3,0,0,11,3,2,0,0,7,1,1
+1966,West Germany,Europe,3,1,0,1,15,6,2,0,0,6,0,0
+1966,Portugal,Europe,1,4,0,0,17,8,2,0,0,5,0,0
+1966,Soviet Union,Europe,2,2,0,0,10,6,2,0,0,5,0,0
+1970,Brazil,South America,5,1,1,0,19,7,3,0,0,7,0,1
+1970,Italy,Europe,4,2,0,1,10,5,2,0,1,6,0,0
+1970,West Germany,Europe,4,3,0,1,17,6,2,0,1,5,0,0
+1970,Uruguay,South America,3,4,0,1,6,5,1,1,1,5,0,0
+1974,West Germany,Europe,5,1,0,1,14,4,2,0,1,7,1,1
+1974,Netherlands,Europe,2,2,0,0,15,6,2,0,1,6,0,0
+1974,Poland,Europe,1,3,0,0,16,5,2,0,1,5,0,0
+1974,Brazil,South America,6,4,1,0,14,12,2,0,1,5,0,0
+1978,Argentina,South America,4,2,0,1,15,4,2,1,0,7,1,1
+1978,Netherlands,Europe,3,1,0,1,15,6,2,1,0,6,0,0
+1978,Brazil,South America,7,3,0,1,10,4,2,1,0,5,0,0
+1978,Italy,Europe,5,4,0,1,9,4,2,1,0,5,0,0
+1982,Italy,Europe,6,4,0,1,12,6,2,1,0,7,0,1
+1982,West Germany,Europe,6,1,1,0,17,7,2,1,0,6,0,0
+1982,Poland,Europe,2,3,0,0,6,6,1,2,0,5,0,0
+1982,France,Europe,4,2,0,0,16,12,1,2,0,5,0,0
+1986,Argentina,South America,5,2,1,0,14,7,2,1,0,7,0,1
+1986,West Germany,Europe,7,1,0,1,8,5,2,1,0,6,0,0
+1986,France,Europe,5,3,0,0,12,6,2,1,0,5,0,0
+1986,Belgium,Europe,3,4,0,0,12,8,2,1,0,5,0,0
+1990,West Germany,Europe,8,1,0,1,15,5,2,1,0,7,0,1
+1990,Argentina,South America,6,2,1,0,5,3,2,1,0,6,0,0
+1990,Italy,Europe,7,3,1,0,10,5,2,1,0,5,1,0
+1990,England,Europe,5,4,0,1,7,6,2,1,0,5,0,0
+1994,Brazil,South America,8,1,0,1,11,3,2,1,0,7,0,1
+1994,Italy,Europe,8,2,1,0,8,5,2,1,0,6,0,0
+1994,Sweden,Europe,5,4,0,0,15,8,2,1,0,5,0,0
+1994,Bulgaria,Europe,3,3,0,0,10,9,2,1,0,5,0,0
+1998,France,Europe,7,1,0,0,15,2,2,1,0,7,1,1
+1998,Brazil,South America,9,2,1,0,18,4,2,1,0,6,0,0
+1998,Croatia,Europe,1,4,0,0,11,5,2,1,0,5,0,0
+1998,Netherlands,Europe,6,3,0,1,13,7,2,1,0,5,0,0
+2002,Brazil,South America,10,1,0,1,18,4,3,0,0,7,0,1
+2002,Germany,Europe,9,2,0,1,14,11,2,0,1,6,0,0
+2002,Turkey,Europe,2,3,0,0,10,4,2,0,1,5,0,0
+2002,South Korea,Asia,4,4,0,0,10,6,2,0,1,5,1,0
+2006,Italy,Europe,10,3,0,1,12,2,2,1,0,7,0,1
+2006,France,Europe,9,2,1,0,9,7,2,1,0,6,0,0
+2006,Germany,Europe,10,1,0,1,14,6,2,1,0,5,1,0
+2006,Portugal,Europe,4,4,0,0,7,4,2,1,0,5,0,0
+2010,Spain,Europe,10,1,0,0,8,2,2,1,0,7,0,1
+2010,Netherlands,Europe,8,2,0,1,12,6,3,0,0,6,0,0
+2010,Germany,Europe,11,3,0,1,16,5,2,1,0,5,0,0
+2010,Uruguay,South America,6,4,0,1,11,7,2,1,0,5,0,0
+2014,Germany,Europe,12,2,0,1,18,4,2,1,0,7,0,1
+2014,Argentina,South America,8,1,0,1,8,4,2,1,0,6,0,0
+2014,Netherlands,Europe,9,3,0,1,15,4,3,0,0,5,0,0
+2014,Brazil,South America,11,4,0,1,11,14,2,1,0,5,1,0
+2018,France,Europe,11,1,1,0,14,6,2,1,0,7,0,1
+2018,Croatia,Europe,3,4,0,0,14,11,2,1,0,6,0,0
+2018,Belgium,Europe,6,3,0,0,16,6,3,0,0,5,0,0
+2018,England,Europe,8,2,0,1,12,8,2,1,0,5,0,0
+2022,Argentina,South America,9,3,0,1,15,8,2,1,0,7,0,1
+2022,France,Europe,12,1,1,0,16,8,2,0,1,6,0,0
+2022,Croatia,Europe,4,4,0,1,8,7,1,2,0,5,0,0
+2022,Morocco,Africa,5,2,0,0,6,5,2,1,0,5,0,0

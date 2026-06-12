@@ -1,0 +1,21 @@
+team,continent,world_cup_appearances_before,fifa_ranking,won_previous_world_cup,runner_up_before,host_nation
+Argentina,South America,10,1,1,0,0
+France,Europe,13,2,0,1,0
+Brazil,South America,12,3,0,0,0
+England,Europe,9,4,0,0,0
+Belgium,Europe,7,5,0,0,0
+Portugal,Europe,5,6,0,0,0
+Netherlands,Europe,10,7,0,1,0
+Spain,Europe,11,8,1,0,0
+Italy,Europe,11,9,0,0,0
+Croatia,Europe,5,10,0,1,0
+Morocco,Africa,6,11,0,0,0
+Germany,Europe,13,12,0,0,0
+Uruguay,South America,7,13,0,0,0
+Colombia,South America,4,14,0,0,0
+Mexico,North America,12,15,0,0,1
+United States,North America,8,16,0,0,1
+Canada,North America,3,17,0,0,1
+Japan,Asia,7,18,0,0,0
+South Korea,Asia,6,19,0,0,0
+Switzerland,Europe,6,20,0,0,0
