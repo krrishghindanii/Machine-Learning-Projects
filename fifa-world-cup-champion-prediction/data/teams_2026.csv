@@ -1,21 +1,49 @@
 team,continent,world_cup_appearances_before,fifa_ranking,won_previous_world_cup,runner_up_before,host_nation
 Argentina,South America,10,1,1,0,0
-France,Europe,13,2,0,1,0
-Brazil,South America,12,3,0,0,0
-England,Europe,9,4,0,0,0
-Belgium,Europe,7,5,0,0,0
-Portugal,Europe,5,6,0,0,0
-Netherlands,Europe,10,7,0,1,0
-Spain,Europe,11,8,1,0,0
-Italy,Europe,11,9,0,0,0
-Croatia,Europe,5,10,0,1,0
+France,Europe,15,2,0,1,0
+Brazil,South America,22,3,0,0,0
+England,Europe,15,4,0,0,0
+Spain,Europe,16,5,0,0,0
+Portugal,Europe,8,6,0,0,0
+Netherlands,Europe,11,7,0,0,0
+Germany,Europe,20,8,0,0,0
+Belgium,Europe,14,9,0,0,0
+Croatia,Europe,6,10,0,0,0
 Morocco,Africa,6,11,0,0,0
-Germany,Europe,13,12,0,0,0
-Uruguay,South America,7,13,0,0,0
-Colombia,South America,4,14,0,0,0
-Mexico,North America,12,15,0,0,1
-United States,North America,8,16,0,0,1
-Canada,North America,3,17,0,0,1
-Japan,Asia,7,18,0,0,0
-South Korea,Asia,6,19,0,0,0
-Switzerland,Europe,6,20,0,0,0
+Colombia,South America,6,12,0,0,0
+Uruguay,South America,14,13,0,0,0
+Mexico,North America,17,14,0,0,1
+United States,North America,11,15,0,0,1
+Japan,Asia,7,16,0,0,0
+Switzerland,Europe,12,17,0,0,0
+Senegal,Africa,3,18,0,0,0
+Austria,Europe,7,19,0,0,0
+South Korea,Asia,11,20,0,0,0
+Ecuador,South America,4,21,0,0,0
+Norway,Europe,3,22,0,0,0
+Iran,Asia,6,23,0,0,0
+Australia,Asia,6,24,0,0,0
+Algeria,Africa,4,25,0,0,0
+Tunisia,Africa,6,26,0,0,0
+Egypt,Africa,3,27,0,0,0
+Sweden,Europe,12,28,0,0,0
+Ivory Coast,Africa,3,29,0,0,0
+Scotland,Europe,8,30,0,0,0
+Turkey,Europe,2,31,0,0,0
+Ghana,Africa,4,32,0,0,0
+Czechia,Europe,1,33,0,0,0
+Paraguay,South America,8,34,0,0,0
+Canada,North America,2,35,0,0,1
+Saudi Arabia,Asia,6,36,0,0,0
+Qatar,Asia,2,37,0,0,0
+Panama,North America,1,38,0,0,0
+South Africa,Africa,3,39,0,0,0
+Iraq,Asia,1,40,0,0,0
+DR Congo,Africa,1,41,0,0,0
+New Zealand,Oceania,2,42,0,0,0
+Jordan,Asia,0,43,0,0,0
+Uzbekistan,Asia,0,44,0,0,0
+Bosnia and Herzegovina,Europe,1,45,0,0,0
+Haiti,North America,1,46,0,0,0
+Curacao,North America,0,47,0,0,0
+Cape Verde,Africa,0,48,0,0,0
